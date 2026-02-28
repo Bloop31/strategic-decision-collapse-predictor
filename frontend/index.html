@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Strategic Decision Collapse Predictor</title>
+</head>
+<body>
+    <h2>Strategic Decision Collapse Predictor</h2>
+
+    <form id="decisionForm">
+        <label>Resource Margin:</label>
+        <input type="number" step="0.01" id="resource_margin"><br><br>
+
+        <label>Dependency Depth:</label>
+        <input type="number" id="dependency_depth"><br><br>
+
+        <label>Volatility Exposure:</label>
+        <input type="number" step="0.01" id="volatility_exposure"><br><br>
+
+        <label>Timeline Compression:</label>
+        <input type="number" step="0.01" id="timeline_compression"><br><br>
+
+        <label>Slack Ratio:</label>
+        <input type="number" step="0.01" id="slack_ratio"><br><br>
+
+        <label>Risk Concentration:</label>
+        <input type="number" step="0.01" id="risk_concentration"><br><br>
+
+        <label>Uncertainty Index:</label>
+        <input type="number" step="0.01" id="uncertainty_index"><br><br>
+
+        <label>Stress Sensitivity:</label>
+        <input type="number" step="0.01" id="stress_sensitivity"><br><br>
+
+        <button type="submit">Predict Collapse Risk</button>
+    </form>
+
+    <h3 id="result"></h3>
+
+    <script src="script.js"></script>
+</body>  
+</html>
